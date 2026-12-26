@@ -1,0 +1,1531 @@
+{
+ "languages": {
+  "en": "English",
+  "uk": "Українська",
+  "ru": "Русский",
+  "de": "Deutsch",
+  "fr": "Français",
+  "es": "Español",
+  "es-419": "Español (Latinoamérica)",
+  "it": "Italiano",
+  "pt-BR": "Português (Brasil)",
+  "pt-PT": "Português (Portugal)",
+  "nl": "Nederlands",
+  "pl": "Polski",
+  "cs": "Čeština",
+  "sk": "Slovenčina",
+  "sl": "Slovenščina",
+  "hr": "Hrvatski",
+  "hu": "Magyar",
+  "ro": "Română",
+  "bg": "Български",
+  "el": "Ελληνικά",
+  "tr": "Türkçe",
+  "sv": "Svenska",
+  "da": "Dansk",
+  "nb": "Norsk bokmål",
+  "fi": "Suomi",
+  "et": "Eesti",
+  "lv": "Latviešu",
+  "lt": "Lietuvių",
+  "ca": "Català",
+  "ja": "日本語",
+  "ko": "한국어",
+  "zh-Hans": "简体中文",
+  "zh-Hant": "繁體中文",
+  "vi": "Tiếng Việt",
+  "th": "ไทย",
+  "id": "Indonesia",
+  "ms": "Bahasa Melayu",
+  "hi": "हिन्दी",
+  "ar": "العربية",
+  "he": "עברית"
+ },
+ "versions": [
+  {
+   "version": "1.0",
+   "stories": {
+    "en": {
+     "intro": "Everything has a good side. I show that one and quietly turn the other to the wall.",
+     "points": [
+      {
+       "title": "Fog that runs after you.",
+       "text": "Put it on somebody in a video, and it goes along, forwards and backwards. If it loses them, it admits it and shows where."
+      },
+      {
+       "title": "Another view behind you.",
+       "text": "Your kitchen, but with the sea. A color, a scene, your own photo or video: nobody has to tidy up."
+      },
+      {
+       "title": "A second life for old posts.",
+       "text": "Mirror it, crop it, shorten it, put one of 17 effects on it. The file forgets where and when it was taken. A very discreet file."
+      },
+      {
+       "title": "A GIF from here to there.",
+       "text": "Choose the seconds: forward, backward or there and back. The cat falls off the sofa as often as you like."
+      },
+      {
+       "title": "A watermark on everything.",
+       "text": "Photos, videos, PDF, Word, Excel, PowerPoint. The only thing I cannot sign yet is a potato."
+      },
+      {
+       "title": "Nothing leaves the Mac.",
+       "text": "There is no server, so there is nothing to leak from."
+      },
+      {
+       "title": "The originals are safe.",
+       "text": "I always make a copy. Experiment as if nobody were watching. Nobody is."
+      },
+      {
+       "title": "40 languages.",
+       "text": "The fog is equally thick in all of them."
+      }
+     ]
+    },
+    "uk": {
+     "intro": "У всього є хороша сторона. Її я показую, а іншу тихо повертаю до стіни.",
+     "points": [
+      {
+       "title": "Туман, що біжить слідом.",
+       "text": "Постав його на когось у відео, і він піде за ним, уперед і назад. Якщо загубить, чесно зізнається й покаже де."
+      },
+      {
+       "title": "Інший краєвид за спиною.",
+       "text": "Твоя кухня, але з морем. Колір, сцена, своє фото або відео: прибирати не треба."
+      },
+      {
+       "title": "Друге життя старих публікацій.",
+       "text": "Віддзеркаль, обріж, вкороти, наклади один із 17 ефектів. Файл забуде, де й коли його зняли. Дуже тактовний файл."
+      },
+      {
+       "title": "Гіфка звідси й досюди.",
+       "text": "Вибери секунди: уперед, назад або туди-назад. Кіт упаде з дивана стільки разів, скільки захочеш."
+      },
+      {
+       "title": "Водяний знак на всьому.",
+       "text": "Фото, відео, PDF, Word, Excel, PowerPoint. Не вмію підписувати поки що тільки картоплю."
+      },
+      {
+       "title": "Нічого не йде з Mac.",
+       "text": "Сервера немає, тож і витікати нізвідки."
+      },
+      {
+       "title": "Оригінали цілі.",
+       "text": "Я завжди роблю копію. Експериментуй так, ніби ніхто не бачить. Ніхто й не бачить."
+      },
+      {
+       "title": "40 мов.",
+       "text": "Туман усіма однаково густий."
+      }
+     ]
+    },
+    "ru": {
+     "intro": "У всего есть хорошая сторона. Её я показываю, а другую тихо поворачиваю к стене.",
+     "points": [
+      {
+       "title": "Туман, который бежит следом.",
+       "text": "Поставь его на кого-нибудь в видео, и он пойдёт за ним, вперёд и назад. Если потеряет, честно признается и покажет где."
+      },
+      {
+       "title": "Другой вид за спиной.",
+       "text": "Твоя кухня, но с морем. Цвет, сцена, своё фото или видео: убираться не нужно."
+      },
+      {
+       "title": "Вторая жизнь старых публикаций.",
+       "text": "Отзеркаль, обрежь, укороти, наложи один из 17 эффектов. Файл забудет, где и когда его сняли. Очень тактичный файл."
+      },
+      {
+       "title": "Гифка отсюда и досюда.",
+       "text": "Выбери секунды: вперёд, назад или туда-обратно. Кот упадёт с дивана столько раз, сколько захочешь."
+      },
+      {
+       "title": "Водяной знак на всём.",
+       "text": "Фото, видео, PDF, Word, Excel, PowerPoint. Не умею подписывать пока только картошку."
+      },
+      {
+       "title": "Ничего не уходит с Mac.",
+       "text": "Сервера нет, поэтому и утекать неоткуда."
+      },
+      {
+       "title": "Оригиналы целы.",
+       "text": "Я всегда делаю копию. Экспериментируй так, будто никто не видит. Никто и не видит."
+      },
+      {
+       "title": "40 языков.",
+       "text": "Туман на всех одинаково густой."
+      }
+     ]
+    },
+    "de": {
+     "intro": "Alles hat eine gute Seite. Die zeige ich, und die andere drehe ich leise zur Wand.",
+     "points": [
+      {
+       "title": "Nebel, der dir nachläuft.",
+       "text": "Leg ihn im Video auf jemanden, und er geht mit, vorwärts und rückwärts. Verliert er ihn, gibt er es zu und zeigt, wo."
+      },
+      {
+       "title": "Eine andere Aussicht hinter dir.",
+       "text": "Deine Küche, aber mit Meer. Eine Farbe, eine Szene, dein eigenes Foto oder Video: Aufräumen muss niemand."
+      },
+      {
+       "title": "Ein zweites Leben für alte Beiträge.",
+       "text": "Spiegeln, zuschneiden, kürzen, einen von 17 Effekten drauf. Die Datei vergisst, wo und wann sie aufgenommen wurde. Eine sehr diskrete Datei."
+      },
+      {
+       "title": "Ein GIF von hier bis da.",
+       "text": "Wähl die Sekunden: vorwärts, rückwärts oder hin und zurück. Die Katze fällt so oft vom Sofa, wie du willst."
+      },
+      {
+       "title": "Ein Wasserzeichen auf allem.",
+       "text": "Fotos, Videos, PDF, Word, Excel, PowerPoint. Nur Kartoffeln kann ich noch nicht signieren."
+      },
+      {
+       "title": "Nichts verlässt den Mac.",
+       "text": "Es gibt keinen Server, also kann auch nichts durchsickern."
+      },
+      {
+       "title": "Die Originale sind sicher.",
+       "text": "Ich mache immer eine Kopie. Probier herum, als würde niemand zusehen. Es sieht auch niemand zu."
+      },
+      {
+       "title": "40 Sprachen.",
+       "text": "Der Nebel ist in allen gleich dicht."
+      }
+     ]
+    },
+    "fr": {
+     "intro": "Tout a un bon côté. Je montre celui-là et je tourne discrètement l’autre vers le mur.",
+     "points": [
+      {
+       "title": "Une brume qui vous suit.",
+       "text": "Posez-la sur quelqu’un dans une vidéo, et elle l’accompagne, en avant comme en arrière. Si elle le perd, elle l’avoue et montre où."
+      },
+      {
+       "title": "Une autre vue derrière vous.",
+       "text": "Votre cuisine, mais avec la mer. Une couleur, une scène, votre propre photo ou vidéo : personne n’a besoin de ranger."
+      },
+      {
+       "title": "Une seconde vie pour les anciennes publications.",
+       "text": "Mettez en miroir, recadrez, raccourcissez, ajoutez un des 17 effets. Le fichier oublie où et quand il a été pris. Un fichier très discret."
+      },
+      {
+       "title": "Un GIF d’ici à là.",
+       "text": "Choisissez les secondes : en avant, en arrière ou aller-retour. Le chat tombe du canapé aussi souvent que vous voulez."
+      },
+      {
+       "title": "Un filigrane sur tout.",
+       "text": "Photos, vidéos, PDF, Word, Excel, PowerPoint. La seule chose que je ne sais pas encore signer, c’est une pomme de terre."
+      },
+      {
+       "title": "Rien ne quitte le Mac.",
+       "text": "Il n’y a pas de serveur, donc rien d’où une fuite pourrait venir."
+      },
+      {
+       "title": "Les originaux sont à l’abri.",
+       "text": "Je fais toujours une copie. Expérimentez comme si personne ne regardait. Personne ne regarde."
+      },
+      {
+       "title": "40 langues.",
+       "text": "La brume est aussi épaisse dans chacune."
+      }
+     ]
+    },
+    "es": {
+     "intro": "Todo tiene un lado bueno. Ese lo enseño, y el otro lo giro en silencio hacia la pared.",
+     "points": [
+      {
+       "title": "Niebla que corre detrás de ti.",
+       "text": "Ponla sobre alguien en un vídeo y lo acompaña, hacia delante y hacia atrás. Si lo pierde, lo reconoce y enseña dónde."
+      },
+      {
+       "title": "Otra vista detrás de ti.",
+       "text": "Tu cocina, pero con mar. Un color, una escena, tu propia foto o vídeo: nadie tiene que ordenar."
+      },
+      {
+       "title": "Una segunda vida para publicaciones antiguas.",
+       "text": "Ponla en espejo, recórtala, acórtala, dale uno de los 17 efectos. El archivo olvida dónde y cuándo se hizo. Un archivo muy discreto."
+      },
+      {
+       "title": "Un GIF de aquí hasta ahí.",
+       "text": "Elige los segundos: adelante, atrás o ida y vuelta. El gato se cae del sofá tantas veces como quieras."
+      },
+      {
+       "title": "Marca de agua en todo.",
+       "text": "Fotos, vídeos, PDF, Word, Excel, PowerPoint. Lo único que aún no sé firmar es una patata."
+      },
+      {
+       "title": "Nada sale del Mac.",
+       "text": "No hay servidor, así que no hay de dónde filtrar nada."
+      },
+      {
+       "title": "Los originales, a salvo.",
+       "text": "Siempre hago una copia. Experimenta como si nadie mirara. Nadie mira."
+      },
+      {
+       "title": "40 idiomas.",
+       "text": "La niebla es igual de espesa en todos."
+      }
+     ]
+    },
+    "es-419": {
+     "intro": "Todo tiene un lado bueno. Ese lo muestro, y el otro lo giro en silencio hacia la pared.",
+     "points": [
+      {
+       "title": "Niebla que corre detrás de ti.",
+       "text": "Ponla sobre alguien en un video y lo acompaña, hacia adelante y hacia atrás. Si lo pierde, lo reconoce y muestra dónde."
+      },
+      {
+       "title": "Otra vista detrás de ti.",
+       "text": "Tu cocina, pero con mar. Un color, una escena, tu propia foto o video: nadie tiene que ordenar."
+      },
+      {
+       "title": "Una segunda vida para publicaciones viejas.",
+       "text": "Ponla en espejo, recórtala, acórtala, dale uno de los 17 efectos. El archivo olvida dónde y cuándo se hizo. Un archivo muy discreto."
+      },
+      {
+       "title": "Un GIF de aquí hasta ahí.",
+       "text": "Elige los segundos: adelante, atrás o ida y vuelta. El gato se cae del sofá tantas veces como quieras."
+      },
+      {
+       "title": "Marca de agua en todo.",
+       "text": "Fotos, videos, PDF, Word, Excel, PowerPoint. Lo único que todavía no sé firmar es una papa."
+      },
+      {
+       "title": "Nada sale de la Mac.",
+       "text": "No hay servidor, así que no hay de dónde filtrar nada."
+      },
+      {
+       "title": "Los originales, a salvo.",
+       "text": "Siempre hago una copia. Experimenta como si nadie mirara. Nadie mira."
+      },
+      {
+       "title": "40 idiomas.",
+       "text": "La niebla es igual de espesa en todos."
+      }
+     ]
+    },
+    "it": {
+     "intro": "Ogni cosa ha un lato buono. Quello lo mostro, e l’altro lo giro piano verso il muro.",
+     "points": [
+      {
+       "title": "Una nebbia che ti corre dietro.",
+       "text": "Mettila su qualcuno in un video e lo accompagna, avanti e indietro. Se lo perde, lo ammette e mostra dove."
+      },
+      {
+       "title": "Un’altra vista alle tue spalle.",
+       "text": "La tua cucina, ma con il mare. Un colore, una scena, la tua foto o il tuo video: nessuno deve riordinare."
+      },
+      {
+       "title": "Una seconda vita per i vecchi post.",
+       "text": "Mettilo allo specchio, taglialo, accorcialo, dagli uno dei 17 effetti. Il file dimentica dove e quando è stato fatto. Un file molto discreto."
+      },
+      {
+       "title": "Una GIF da qui a lì.",
+       "text": "Scegli i secondi: avanti, indietro o avanti e indietro. Il gatto cade dal divano tutte le volte che vuoi."
+      },
+      {
+       "title": "Una filigrana su tutto.",
+       "text": "Foto, video, PDF, Word, Excel, PowerPoint. L’unica cosa che ancora non so firmare è una patata."
+      },
+      {
+       "title": "Niente lascia il Mac.",
+       "text": "Non c’è un server, quindi non c’è da dove far uscire qualcosa."
+      },
+      {
+       "title": "Gli originali sono al sicuro.",
+       "text": "Faccio sempre una copia. Sperimenta come se nessuno guardasse. Nessuno guarda."
+      },
+      {
+       "title": "40 lingue.",
+       "text": "La nebbia è ugualmente fitta in tutte."
+      }
+     ]
+    },
+    "pt-BR": {
+     "intro": "Tudo tem um lado bom. Esse eu mostro, e o outro viro de mansinho para a parede.",
+     "points": [
+      {
+       "title": "Névoa que corre atrás de você.",
+       "text": "Coloque-a sobre alguém em um vídeo e ela vai junto, para a frente e para trás. Se perder a pessoa, admite e mostra onde."
+      },
+      {
+       "title": "Outra vista atrás de você.",
+       "text": "Sua cozinha, mas com o mar. Uma cor, uma cena, sua própria foto ou vídeo: ninguém precisa arrumar nada."
+      },
+      {
+       "title": "Uma segunda vida para posts antigos.",
+       "text": "Espelhe, corte, encurte, ponha um dos 17 efeitos. O arquivo esquece onde e quando foi feito. Um arquivo muito discreto."
+      },
+      {
+       "title": "Um GIF daqui até ali.",
+       "text": "Escolha os segundos: para a frente, para trás ou vai e volta. O gato cai do sofá quantas vezes você quiser."
+      },
+      {
+       "title": "Marca-d’água em tudo.",
+       "text": "Fotos, vídeos, PDF, Word, Excel, PowerPoint. A única coisa que ainda não sei assinar é uma batata."
+      },
+      {
+       "title": "Nada sai do Mac.",
+       "text": "Não há servidor, então não há de onde vazar."
+      },
+      {
+       "title": "Os originais estão seguros.",
+       "text": "Sempre faço uma cópia. Experimente como se ninguém estivesse olhando. Ninguém está."
+      },
+      {
+       "title": "40 idiomas.",
+       "text": "A névoa é igualmente densa em todos."
+      }
+     ]
+    },
+    "pt-PT": {
+     "intro": "Tudo tem um lado bom. Esse mostro-o, e o outro viro-o baixinho para a parede.",
+     "points": [
+      {
+       "title": "Nevoeiro que corre atrás de si.",
+       "text": "Ponha-o sobre alguém num vídeo e ele acompanha, para a frente e para trás. Se perder a pessoa, admite-o e mostra onde."
+      },
+      {
+       "title": "Outra vista atrás de si.",
+       "text": "A sua cozinha, mas com o mar. Uma cor, uma cena, a sua própria fotografia ou vídeo: ninguém tem de arrumar nada."
+      },
+      {
+       "title": "Uma segunda vida para publicações antigas.",
+       "text": "Espelhe, corte, encurte, ponha um dos 17 efeitos. O ficheiro esquece onde e quando foi feito. Um ficheiro muito discreto."
+      },
+      {
+       "title": "Um GIF daqui até ali.",
+       "text": "Escolha os segundos: para a frente, para trás ou ida e volta. O gato cai do sofá as vezes que quiser."
+      },
+      {
+       "title": "Marca de água em tudo.",
+       "text": "Fotografias, vídeos, PDF, Word, Excel, PowerPoint. A única coisa que ainda não sei assinar é uma batata."
+      },
+      {
+       "title": "Nada sai do Mac.",
+       "text": "Não há servidor, por isso não há de onde verter."
+      },
+      {
+       "title": "Os originais estão a salvo.",
+       "text": "Faço sempre uma cópia. Experimente como se ninguém estivesse a ver. Ninguém está."
+      },
+      {
+       "title": "40 línguas.",
+       "text": "O nevoeiro é igualmente denso em todas."
+      }
+     ]
+    },
+    "nl": {
+     "intro": "Alles heeft een goede kant. Die laat ik zien, en de andere draai ik stilletjes naar de muur.",
+     "points": [
+      {
+       "title": "Mist die je achternaloopt.",
+       "text": "Leg hem in een video op iemand en hij gaat mee, vooruit en achteruit. Raakt hij iemand kwijt, dan geeft hij dat toe en laat hij zien waar."
+      },
+      {
+       "title": "Een ander uitzicht achter je.",
+       "text": "Je keuken, maar dan met zee. Een kleur, een scène, je eigen foto of video: niemand hoeft op te ruimen."
+      },
+      {
+       "title": "Een tweede leven voor oude posts.",
+       "text": "Spiegelen, bijsnijden, inkorten, een van de 17 effecten erop. Het bestand vergeet waar en wanneer het is gemaakt. Een heel discreet bestand."
+      },
+      {
+       "title": "Een gif van hier tot daar.",
+       "text": "Kies de seconden: vooruit, achteruit of heen en terug. De kat valt zo vaak van de bank als je wilt."
+      },
+      {
+       "title": "Een watermerk op alles.",
+       "text": "Foto’s, video’s, pdf, Word, Excel, PowerPoint. Het enige wat ik nog niet kan signeren is een aardappel."
+      },
+      {
+       "title": "Niets verlaat de Mac.",
+       "text": "Er is geen server, dus er valt niets te lekken."
+      },
+      {
+       "title": "De originelen zijn veilig.",
+       "text": "Ik maak altijd een kopie. Experimenteer alsof niemand kijkt. Er kijkt ook niemand."
+      },
+      {
+       "title": "40 talen.",
+       "text": "De mist is in alle talen even dik."
+      }
+     ]
+    },
+    "pl": {
+     "intro": "Wszystko ma dobrą stronę. Tę pokazuję, a drugą po cichu odwracam do ściany.",
+     "points": [
+      {
+       "title": "Mgła, która za tobą biegnie.",
+       "text": "Połóż ją na kimś w filmie, a pójdzie za nim, do przodu i do tyłu. Jeśli go zgubi, przyzna się i pokaże gdzie."
+      },
+      {
+       "title": "Inny widok za plecami.",
+       "text": "Twoja kuchnia, ale z morzem. Kolor, scena, własne zdjęcie lub film: nikt nie musi sprzątać."
+      },
+      {
+       "title": "Drugie życie starych postów.",
+       "text": "Odbij w lustrze, przytnij, skróć, nałóż jeden z 17 efektów. Plik zapomina, gdzie i kiedy powstał. Bardzo dyskretny plik."
+      },
+      {
+       "title": "GIF stąd dotąd.",
+       "text": "Wybierz sekundy: do przodu, do tyłu albo tam i z powrotem. Kot spadnie z kanapy tyle razy, ile zechcesz."
+      },
+      {
+       "title": "Znak wodny na wszystkim.",
+       "text": "Zdjęcia, filmy, PDF, Word, Excel, PowerPoint. Nie umiem jeszcze podpisać tylko ziemniaka."
+      },
+      {
+       "title": "Nic nie opuszcza Maca.",
+       "text": "Nie ma serwera, więc nie ma skąd wyciekać."
+      },
+      {
+       "title": "Oryginały są bezpieczne.",
+       "text": "Zawsze robię kopię. Eksperymentuj, jakby nikt nie patrzył. Nikt nie patrzy."
+      },
+      {
+       "title": "40 języków.",
+       "text": "Mgła jest w każdym równie gęsta."
+      }
+     ]
+    },
+    "cs": {
+     "intro": "Všechno má dobrou stránku. Tu ukazuju, a tu druhou potichu otáčím ke zdi.",
+     "points": [
+      {
+       "title": "Mlha, která za vámi běží.",
+       "text": "Položte ji ve videu na někoho a půjde s ním, dopředu i dozadu. Když ho ztratí, přizná to a ukáže kde."
+      },
+      {
+       "title": "Jiný výhled za zády.",
+       "text": "Vaše kuchyně, ale s mořem. Barva, scéna, vlastní fotka nebo video: nikdo nemusí uklízet."
+      },
+      {
+       "title": "Druhý život starých příspěvků.",
+       "text": "Zrcadlete, ořízněte, zkraťte, přidejte jeden ze 17 efektů. Soubor zapomene, kde a kdy vznikl. Velmi diskrétní soubor."
+      },
+      {
+       "title": "GIF odsud až sem.",
+       "text": "Vyberte vteřiny: dopředu, pozpátku nebo tam a zpět. Kočka spadne z gauče tolikrát, kolikrát budete chtít."
+      },
+      {
+       "title": "Vodoznak na všem.",
+       "text": "Fotky, videa, PDF, Word, Excel, PowerPoint. Podepsat zatím neumím jen bramboru."
+      },
+      {
+       "title": "Nic neopustí Mac.",
+       "text": "Žádný server není, takže není odkud co unikne."
+      },
+      {
+       "title": "Originály jsou v bezpečí.",
+       "text": "Vždycky udělám kopii. Experimentujte, jako by se nikdo nedíval. Nikdo se nedívá."
+      },
+      {
+       "title": "40 jazyků.",
+       "text": "Mlha je ve všech stejně hustá."
+      }
+     ]
+    },
+    "sk": {
+     "intro": "Všetko má dobrú stránku. Tú ukazujem, a tú druhú potichu otáčam k stene.",
+     "points": [
+      {
+       "title": "Hmla, ktorá za vami beží.",
+       "text": "Položte ju vo videu na niekoho a pôjde s ním, dopredu aj dozadu. Keď ho stratí, prizná to a ukáže kde."
+      },
+      {
+       "title": "Iný výhľad za chrbtom.",
+       "text": "Vaša kuchyňa, ale s morom. Farba, scéna, vlastná fotka alebo video: nikto nemusí upratovať."
+      },
+      {
+       "title": "Druhý život starých príspevkov.",
+       "text": "Zrkadlite, orežte, skráťte, pridajte jeden zo 17 efektov. Súbor zabudne, kde a kedy vznikol. Veľmi diskrétny súbor."
+      },
+      {
+       "title": "GIF odtiaľto až sem.",
+       "text": "Vyberte sekundy: dopredu, pospiatky alebo tam a späť. Mačka spadne z gauča toľkokrát, koľkokrát budete chcieť."
+      },
+      {
+       "title": "Vodoznak na všetkom.",
+       "text": "Fotky, videá, PDF, Word, Excel, PowerPoint. Podpísať zatiaľ neviem iba zemiak."
+      },
+      {
+       "title": "Nič neopustí Mac.",
+       "text": "Server žiadny nie je, takže niet odkiaľ niečo uniknúť."
+      },
+      {
+       "title": "Originály sú v bezpečí.",
+       "text": "Vždy urobím kópiu. Experimentujte, akoby sa nikto nepozeral. Nikto sa nepozerá."
+      },
+      {
+       "title": "40 jazykov.",
+       "text": "Hmla je vo všetkých rovnako hustá."
+      }
+     ]
+    },
+    "sl": {
+     "intro": "Vse ima dobro stran. To pokažem, drugo pa tiho obrnem k steni.",
+     "points": [
+      {
+       "title": "Megla, ki teče za vami.",
+       "text": "Položite jo na nekoga v videu in gre z njim, naprej in nazaj. Če ga izgubi, to prizna in pokaže, kje."
+      },
+      {
+       "title": "Drugačen razgled za hrbtom.",
+       "text": "Vaša kuhinja, ampak z morjem. Barva, prizor, lastna fotografija ali video: nikomur ni treba pospravljati."
+      },
+      {
+       "title": "Drugo življenje starih objav.",
+       "text": "Zrcalite, obrežite, skrajšajte, dodajte enega od 17 učinkov. Datoteka pozabi, kje in kdaj je nastala. Zelo diskretna datoteka."
+      },
+      {
+       "title": "GIF od tu do tam.",
+       "text": "Izberite sekunde: naprej, nazaj ali tja in nazaj. Mačka pade s kavča tolikokrat, kolikor želite."
+      },
+      {
+       "title": "Vodni žig na vsem.",
+       "text": "Fotografije, videi, PDF, Word, Excel, PowerPoint. Podpisati še ne znam le krompirja."
+      },
+      {
+       "title": "Nič ne zapusti Maca.",
+       "text": "Strežnika ni, zato nima kaj od kod uhajati."
+      },
+      {
+       "title": "Izvirniki so varni.",
+       "text": "Vedno naredim kopijo. Preizkušajte, kot da nihče ne gleda. Saj nihče ne gleda."
+      },
+      {
+       "title": "40 jezikov.",
+       "text": "Megla je v vseh enako gosta."
+      }
+     ]
+    },
+    "hr": {
+     "intro": "Sve ima dobru stranu. Nju pokazujem, a drugu tiho okrećem prema zidu.",
+     "points": [
+      {
+       "title": "Magla koja trči za vama.",
+       "text": "Stavite je na nekoga u videu i ići će s njim, naprijed i natrag. Ako ga izgubi, priznat će i pokazati gdje."
+      },
+      {
+       "title": "Drugi pogled iza leđa.",
+       "text": "Vaša kuhinja, ali s morem. Boja, prizor, vlastita fotografija ili videozapis: nitko ne mora pospremati."
+      },
+      {
+       "title": "Drugi život starih objava.",
+       "text": "Zrcalite, obrežite, skratite, dodajte jedan od 17 efekata. Datoteka zaboravlja gdje je i kada nastala. Vrlo diskretna datoteka."
+      },
+      {
+       "title": "GIF odavde dovde.",
+       "text": "Odaberite sekunde: naprijed, unatrag ili tamo i natrag. Mačka pada s kauča koliko god puta želite."
+      },
+      {
+       "title": "Vodeni žig na svemu.",
+       "text": "Fotografije, videi, PDF, Word, Excel, PowerPoint. Jedino još ne znam potpisati krumpir."
+      },
+      {
+       "title": "Ništa ne napušta Mac.",
+       "text": "Poslužitelja nema, pa nema ni odakle procuriti."
+      },
+      {
+       "title": "Izvornici su sigurni.",
+       "text": "Uvijek napravim kopiju. Eksperimentirajte kao da nitko ne gleda. Nitko i ne gleda."
+      },
+      {
+       "title": "40 jezika.",
+       "text": "Magla je u svima jednako gusta."
+      }
+     ]
+    },
+    "hu": {
+     "intro": "Mindennek van jó oldala. Azt megmutatom, a másikat csendben a fal felé fordítom.",
+     "points": [
+      {
+       "title": "Köd, amely Ön után fut.",
+       "text": "Tegye valakire egy videóban, és vele megy, előre és hátra. Ha elveszíti, bevallja, és megmutatja, hol."
+      },
+      {
+       "title": "Más kilátás a háta mögött.",
+       "text": "Az Ön konyhája, csak tengerrel. Egy szín, egy jelenet, saját fotó vagy videó: senkinek sem kell rendet raknia."
+      },
+      {
+       "title": "Régi bejegyzések második élete.",
+       "text": "Tükrözze, vágja meg, rövidítse, tegyen rá egyet a 17 effektusból. A fájl elfelejti, hol és mikor készült. Nagyon diszkrét fájl."
+      },
+      {
+       "title": "GIF innentől odáig.",
+       "text": "Válassza ki a másodperceket: előre, hátrafelé vagy oda-vissza. A macska annyiszor esik le a kanapéról, ahányszor csak akarja."
+      },
+      {
+       "title": "Vízjel mindenen.",
+       "text": "Fotók, videók, PDF, Word, Excel, PowerPoint. Egyedül a krumplit nem tudom még aláírni."
+      },
+      {
+       "title": "Semmi sem hagyja el a Macet.",
+       "text": "Nincs szerver, így nincs honnan kiszivárogni."
+      },
+      {
+       "title": "Az eredetik biztonságban vannak.",
+       "text": "Mindig másolatot készítek. Kísérletezzen úgy, mintha senki sem nézné. Nem is nézi senki."
+      },
+      {
+       "title": "40 nyelv.",
+       "text": "A köd mindegyiken egyformán sűrű."
+      }
+     ]
+    },
+    "ro": {
+     "intro": "Orice are o parte bună. Pe aceea o arăt, iar pe cealaltă o întorc încet cu fața la perete.",
+     "points": [
+      {
+       "title": "Ceață care aleargă după dvs.",
+       "text": "Puneți-o peste cineva într-un videoclip și merge cu el, înainte și înapoi. Dacă îl pierde, recunoaște și arată unde."
+      },
+      {
+       "title": "Altă priveliște în spatele dvs.",
+       "text": "Bucătăria dvs., dar cu marea. O culoare, o scenă, propria poză sau propriul film: nimeni nu trebuie să facă ordine."
+      },
+      {
+       "title": "A doua viață a postărilor vechi.",
+       "text": "Puneți-o în oglindă, tăiați-o, scurtați-o, dați-i unul din cele 17 efecte. Fișierul uită unde și când a fost făcut. Un fișier foarte discret."
+      },
+      {
+       "title": "Un GIF de aici până acolo.",
+       "text": "Alegeți secundele: înainte, înapoi sau dus-întors. Pisica pică de pe canapea de câte ori vreți."
+      },
+      {
+       "title": "Filigran pe orice.",
+       "text": "Poze, videoclipuri, PDF, Word, Excel, PowerPoint. Singurul lucru pe care încă nu știu să-l semnez e un cartof."
+      },
+      {
+       "title": "Nimic nu părăsește Mac-ul.",
+       "text": "Nu există server, deci nu are de unde să se scurgă ceva."
+      },
+      {
+       "title": "Originalele sunt în siguranță.",
+       "text": "Fac mereu o copie. Experimentați ca și cum nu s-ar uita nimeni. Nu se uită nimeni."
+      },
+      {
+       "title": "40 de limbi.",
+       "text": "Ceața e la fel de deasă în toate."
+      }
+     ]
+    },
+    "bg": {
+     "intro": "Всичко има добра страна. Нея показвам, а другата тихо обръщам към стената.",
+     "points": [
+      {
+       "title": "Мъгла, която тича след вас.",
+       "text": "Сложете я върху някого във видео и тя тръгва с него, напред и назад. Ако го изгуби, си признава и показва къде."
+      },
+      {
+       "title": "Друга гледка зад гърба.",
+       "text": "Вашата кухня, но с море. Цвят, сцена, своя снимка или видео: никой не трябва да разтребва."
+      },
+      {
+       "title": "Втори живот за стари публикации.",
+       "text": "Обърнете огледално, изрежете, скъсете, сложете един от 17-те ефекта. Файлът забравя къде и кога е сниман. Много дискретен файл."
+      },
+      {
+       "title": "GIF от тук до там.",
+       "text": "Изберете секундите: напред, назад или напред-назад. Котката пада от дивана толкова пъти, колкото поискате."
+      },
+      {
+       "title": "Воден знак върху всичко.",
+       "text": "Снимки, видео, PDF, Word, Excel, PowerPoint. Единственото, което още не мога да подпиша, е картоф."
+      },
+      {
+       "title": "Нищо не напуска Mac.",
+       "text": "Сървър няма, така че няма откъде да изтече."
+      },
+      {
+       "title": "Оригиналите са в безопасност.",
+       "text": "Винаги правя копие. Експериментирайте, сякаш никой не гледа. Никой не гледа."
+      },
+      {
+       "title": "40 езика.",
+       "text": "Мъглата е еднакво гъста на всички."
+      }
+     ]
+    },
+    "el": {
+     "intro": "Όλα έχουν μια καλή πλευρά. Αυτήν τη δείχνω, και την άλλη τη γυρίζω αθόρυβα στον τοίχο.",
+     "points": [
+      {
+       "title": "Ομίχλη που τρέχει πίσω σας.",
+       "text": "Βάλτε την πάνω σε κάποιον σε ένα βίντεο και πηγαίνει μαζί του, μπροστά και πίσω. Αν τον χάσει, το παραδέχεται και δείχνει πού."
+      },
+      {
+       "title": "Άλλη θέα πίσω σας.",
+       "text": "Η κουζίνα σας, αλλά με θάλασσα. Ένα χρώμα, μια σκηνή, δική σας φωτογραφία ή βίντεο: κανείς δεν χρειάζεται να συμμαζέψει."
+      },
+      {
+       "title": "Δεύτερη ζωή για παλιές αναρτήσεις.",
+       "text": "Καθρεφτίστε, κόψτε, μικρύνετε, βάλτε ένα από τα 17 εφέ. Το αρχείο ξεχνά πού και πότε τραβήχτηκε. Πολύ διακριτικό αρχείο."
+      },
+      {
+       "title": "Ένα GIF από εδώ ως εκεί.",
+       "text": "Διαλέξτε τα δευτερόλεπτα: μπροστά, ανάποδα ή μπρος πίσω. Η γάτα πέφτει από τον καναπέ όσες φορές θέλετε."
+      },
+      {
+       "title": "Υδατογράφημα σε όλα.",
+       "text": "Φωτογραφίες, βίντεο, PDF, Word, Excel, PowerPoint. Το μόνο που δεν ξέρω ακόμη να υπογράφω είναι μια πατάτα."
+      },
+      {
+       "title": "Τίποτα δεν φεύγει από το Mac.",
+       "text": "Δεν υπάρχει διακομιστής, άρα δεν υπάρχει από πού να διαρρεύσει κάτι."
+      },
+      {
+       "title": "Τα πρωτότυπα είναι ασφαλή.",
+       "text": "Φτιάχνω πάντα αντίγραφο. Πειραματιστείτε σαν να μη βλέπει κανείς. Δεν βλέπει κανείς."
+      },
+      {
+       "title": "40 γλώσσες.",
+       "text": "Η ομίχλη είναι εξίσου πυκνή σε όλες."
+      }
+     ]
+    },
+    "tr": {
+     "intro": "Her şeyin iyi bir yanı vardır. Onu gösteririm, öbürünü sessizce duvara çeviririm.",
+     "points": [
+      {
+       "title": "Peşinizden koşan sis.",
+       "text": "Bir videoda birinin üzerine koyun, onunla birlikte ileri de gider geri de. Kaybederse itiraf eder ve nerede olduğunu gösterir."
+      },
+      {
+       "title": "Arkanızda başka bir manzara.",
+       "text": "Kendi mutfağınız, ama denizli. Bir renk, bir sahne, kendi fotoğraf veya videonuz: kimsenin ortalığı toplaması gerekmez."
+      },
+      {
+       "title": "Eski gönderilere ikinci bir hayat.",
+       "text": "Aynalayın, kırpın, kısaltın, 17 efektten birini ekleyin. Dosya nerede ve ne zaman çekildiğini unutur. Çok ağzı sıkı bir dosya."
+      },
+      {
+       "title": "Buradan şuraya bir GIF.",
+       "text": "Saniyeleri seçin: ileri, geri ya da git gel. Kedi koltuktan istediğiniz kadar düşer."
+      },
+      {
+       "title": "Her şeye filigran.",
+       "text": "Fotoğraf, video, PDF, Word, Excel, PowerPoint. Henüz imzalayamadığım tek şey patates."
+      },
+      {
+       "title": "Mac’ten hiçbir şey çıkmaz.",
+       "text": "Sunucu yok, yani sızacak bir yer de yok."
+      },
+      {
+       "title": "Özgün dosyalar güvende.",
+       "text": "Her zaman bir kopya yaparım. Kimse bakmıyormuş gibi deneyin. Bakan da yok."
+      },
+      {
+       "title": "40 dil.",
+       "text": "Sis hepsinde aynı yoğunlukta."
+      }
+     ]
+    },
+    "sv": {
+     "intro": "Allt har en bra sida. Den visar jag, och den andra vänder jag tyst mot väggen.",
+     "points": [
+      {
+       "title": "Dimma som springer efter dig.",
+       "text": "Lägg den på någon i en video så följer den med, framåt och bakåt. Tappar den bort någon erkänner den det och visar var."
+      },
+      {
+       "title": "En annan utsikt bakom dig.",
+       "text": "Ditt kök, fast med havet. En färg, en scen, din egen bild eller video: ingen behöver städa."
+      },
+      {
+       "title": "Ett andra liv för gamla inlägg.",
+       "text": "Spegla, beskär, korta, lägg på en av 17 effekter. Filen glömmer var och när den togs. En mycket diskret fil."
+      },
+      {
+       "title": "En GIF härifrån och dit.",
+       "text": "Välj sekunderna: framåt, baklänges eller fram och åter. Katten ramlar ner från soffan så ofta du vill."
+      },
+      {
+       "title": "En vattenstämpel på allt.",
+       "text": "Bilder, videor, PDF, Word, Excel, PowerPoint. Det enda jag inte kan signera än är en potatis."
+      },
+      {
+       "title": "Ingenting lämnar datorn.",
+       "text": "Det finns ingen server, så det finns inget att läcka från."
+      },
+      {
+       "title": "Originalen är trygga.",
+       "text": "Jag gör alltid en kopia. Experimentera som om ingen såg på. Ingen ser på."
+      },
+      {
+       "title": "40 språk.",
+       "text": "Dimman är lika tät på alla."
+      }
+     ]
+    },
+    "da": {
+     "intro": "Alting har en god side. Den viser jeg, og den anden vender jeg stille mod væggen.",
+     "points": [
+      {
+       "title": "Tåge, der løber efter dig.",
+       "text": "Læg den på nogen i en video, og den følger med, frem og tilbage. Mister den dem, indrømmer den det og viser hvor."
+      },
+      {
+       "title": "En anden udsigt bag dig.",
+       "text": "Dit køkken, bare med havet. En farve, en scene, dit eget billede eller din egen video: ingen behøver at rydde op."
+      },
+      {
+       "title": "Et andet liv til gamle opslag.",
+       "text": "Spejlvend, beskær, forkort, læg en af 17 effekter på. Filen glemmer, hvor og hvornår den blev taget. En meget diskret fil."
+      },
+      {
+       "title": "En GIF herfra og dertil.",
+       "text": "Vælg sekunderne: fremad, baglæns eller frem og tilbage. Katten falder ned fra sofaen, så tit du vil."
+      },
+      {
+       "title": "Et vandmærke på alt.",
+       "text": "Fotos, videoer, PDF, Word, Excel, PowerPoint. Det eneste, jeg endnu ikke kan signere, er en kartoffel."
+      },
+      {
+       "title": "Intet forlader din Mac.",
+       "text": "Der er ingen server, så der er intet at lække fra."
+      },
+      {
+       "title": "Originalerne er i sikkerhed.",
+       "text": "Jeg laver altid en kopi. Eksperimentér, som om ingen kigger. Det er der heller ingen, der gør."
+      },
+      {
+       "title": "40 sprog.",
+       "text": "Tågen er lige tæt på dem alle."
+      }
+     ]
+    },
+    "nb": {
+     "intro": "Alt har en god side. Den viser jeg, og den andre snur jeg stille mot veggen.",
+     "points": [
+      {
+       "title": "Tåke som løper etter deg.",
+       "text": "Legg den på noen i en video, og den følger med, forover og bakover. Mister den dem, innrømmer den det og viser hvor."
+      },
+      {
+       "title": "En annen utsikt bak deg.",
+       "text": "Kjøkkenet ditt, men med havet. En farge, en scene, ditt eget bilde eller din egen video: ingen trenger å rydde."
+      },
+      {
+       "title": "Et nytt liv for gamle innlegg.",
+       "text": "Speilvend, beskjær, kort ned, legg på en av 17 effekter. Filen glemmer hvor og når den ble tatt. En svært diskret fil."
+      },
+      {
+       "title": "En GIF herfra og dit.",
+       "text": "Velg sekundene: forover, bakover eller frem og tilbake. Katten faller ned fra sofaen så ofte du vil."
+      },
+      {
+       "title": "Et vannmerke på alt.",
+       "text": "Bilder, videoer, PDF, Word, Excel, PowerPoint. Det eneste jeg ikke kan signere ennå, er en potet."
+      },
+      {
+       "title": "Ingenting forlater Mac-en.",
+       "text": "Det finnes ingen server, så det er ingenting å lekke fra."
+      },
+      {
+       "title": "Originalene er trygge.",
+       "text": "Jeg lager alltid en kopi. Eksperimenter som om ingen ser på. Det er det heller ingen som gjør."
+      },
+      {
+       "title": "40 språk.",
+       "text": "Tåken er like tett på alle."
+      }
+     ]
+    },
+    "fi": {
+     "intro": "Kaikella on hyvä puolensa. Sen näytän, ja toisen käännän hiljaa seinään päin.",
+     "points": [
+      {
+       "title": "Sumu, joka juoksee perässäsi.",
+       "text": "Laita se jonkun päälle videossa, niin se kulkee mukana, eteen- ja taaksepäin. Jos se kadottaa kohteen, se myöntää sen ja näyttää missä."
+      },
+      {
+       "title": "Toinen näkymä selkäsi takana.",
+       "text": "Oma keittiösi, mutta meren kera. Väri, maisema, oma kuva tai video: kenenkään ei tarvitse siivota."
+      },
+      {
+       "title": "Vanhoille julkaisuille toinen elämä.",
+       "text": "Peilaa, rajaa, lyhennä, lisää yksi 17 tehosteesta. Tiedosto unohtaa, missä ja milloin se otettiin. Hyvin hienotunteinen tiedosto."
+      },
+      {
+       "title": "GIF täältä tuonne.",
+       "text": "Valitse sekunnit: eteenpäin, taaksepäin tai edestakaisin. Kissa putoaa sohvalta niin monta kertaa kuin haluat."
+      },
+      {
+       "title": "Vesileima kaikkeen.",
+       "text": "Kuvat, videot, PDF, Word, Excel, PowerPoint. Ainoa, mitä en vielä osaa signeerata, on peruna."
+      },
+      {
+       "title": "Mikään ei lähde Macista.",
+       "text": "Palvelinta ei ole, joten ei ole mistä vuotaa."
+      },
+      {
+       "title": "Alkuperäiset ovat turvassa.",
+       "text": "Teen aina kopion. Kokeile kuin kukaan ei katsoisi. Kukaan ei katso."
+      },
+      {
+       "title": "40 kieltä.",
+       "text": "Sumu on niissä kaikissa yhtä sakea."
+      }
+     ]
+    },
+    "et": {
+     "intro": "Kõigel on hea külg. Seda ma näitan, ja teise pööran vaikselt seina poole.",
+     "points": [
+      {
+       "title": "Udu, mis jookseb järele.",
+       "text": "Pange see videos kellegi peale ja see läheb kaasa, edasi ja tagasi. Kui kaotab, siis tunnistab üles ja näitab, kus."
+      },
+      {
+       "title": "Teine vaade selja taga.",
+       "text": "Teie köök, aga merega. Värv, stseen, oma foto või video: keegi ei pea koristama."
+      },
+      {
+       "title": "Vanadele postitustele teine elu.",
+       "text": "Peegeldage, kärpige, lühendage, lisage üks 17 efektist. Fail unustab, kus ja millal see tehti. Väga diskreetne fail."
+      },
+      {
+       "title": "GIF siit sinnani.",
+       "text": "Valige sekundid: edasi, tagurpidi või edasi-tagasi. Kass kukub diivanilt nii mitu korda, kui soovite."
+      },
+      {
+       "title": "Vesimärk kõigele.",
+       "text": "Fotod, videod, PDF, Word, Excel, PowerPoint. Ainus, mida ma veel signeerida ei oska, on kartul."
+      },
+      {
+       "title": "Miski ei lahku Macist.",
+       "text": "Serverit ei ole, seega pole kust lekkida."
+      },
+      {
+       "title": "Originaalid on kindlas kohas.",
+       "text": "Teen alati koopia. Katsetage, nagu keegi ei vaataks. Keegi ei vaatagi."
+      },
+      {
+       "title": "40 keelt.",
+       "text": "Udu on kõigis ühtviisi paks."
+      }
+     ]
+    },
+    "lv": {
+     "intro": "Visam ir laba puse. To es rādu, bet otru klusiņām pagriežu pret sienu.",
+     "points": [
+      {
+       "title": "Migla, kas skrien līdzi.",
+       "text": "Uzlieciet to kādam video, un tā ies līdzi, uz priekšu un atpakaļ. Ja pazaudē, tā atzīstas un parāda, kur."
+      },
+      {
+       "title": "Cits skats aiz muguras.",
+       "text": "Jūsu virtuve, tikai ar jūru. Krāsa, aina, savs fotoattēls vai video: nevienam nav jākārto."
+      },
+      {
+       "title": "Vecām publikācijām otra dzīve.",
+       "text": "Apgrieziet spoguļattēlā, apgrieziet malas, saīsiniet, pievienojiet vienu no 17 efektiem. Fails aizmirst, kur un kad tas uzņemts. Ļoti diskrēts fails."
+      },
+      {
+       "title": "GIF no šejienes līdz turienei.",
+       "text": "Izvēlieties sekundes: uz priekšu, atpakaļ vai turp un atpakaļ. Kaķis nokrīt no dīvāna tik reižu, cik vēlaties."
+      },
+      {
+       "title": "Ūdenszīme uz visa.",
+       "text": "Fotoattēli, video, PDF, Word, Excel, PowerPoint. Vienīgais, ko vēl neprotu parakstīt, ir kartupelis."
+      },
+      {
+       "title": "Nekas nepamet Mac.",
+       "text": "Servera nav, tāpēc nav no kā noplūst."
+      },
+      {
+       "title": "Oriģināli ir drošībā.",
+       "text": "Es vienmēr taisu kopiju. Eksperimentējiet tā, it kā neviens neredzētu. Neviens arī neredz."
+      },
+      {
+       "title": "40 valodas.",
+       "text": "Migla visās ir vienlīdz bieza."
+      }
+     ]
+    },
+    "lt": {
+     "intro": "Viskas turi gerąją pusę. Ją rodau, o kitą tyliai atsuku į sieną.",
+     "points": [
+      {
+       "title": "Rūkas, kuris bėga iš paskos.",
+       "text": "Uždėkite jį ant ko nors vaizdo įraše, ir jis eis kartu, pirmyn ir atgal. Jei pames, prisipažins ir parodys kur."
+      },
+      {
+       "title": "Kitas vaizdas už nugaros.",
+       "text": "Jūsų virtuvė, tik su jūra. Spalva, scena, sava nuotrauka ar vaizdo įrašas: niekam nereikia tvarkytis."
+      },
+      {
+       "title": "Antras senų įrašų gyvenimas.",
+       "text": "Apverskite veidrodiškai, apkarpykite, sutrumpinkite, uždėkite vieną iš 17 efektų. Failas pamiršta, kur ir kada buvo padarytas. Labai diskretiškas failas."
+      },
+      {
+       "title": "GIF nuo čia iki ten.",
+       "text": "Pasirinkite sekundes: pirmyn, atgal arba pirmyn ir atgal. Katė nukris nuo sofos tiek kartų, kiek norėsite."
+      },
+      {
+       "title": "Vandenženklis ant visko.",
+       "text": "Nuotraukos, vaizdo įrašai, PDF, Word, Excel, PowerPoint. Vienintelis dalykas, kurio dar nemoku pasirašyti, yra bulvė."
+      },
+      {
+       "title": "Niekas neišeina iš „Mac“.",
+       "text": "Serverio nėra, tad nėra iš kur ir nutekėti."
+      },
+      {
+       "title": "Originalai saugūs.",
+       "text": "Visada padarau kopiją. Eksperimentuokite taip, lyg niekas nematytų. Niekas ir nemato."
+      },
+      {
+       "title": "40 kalbų.",
+       "text": "Rūkas visomis vienodai tirštas."
+      }
+     ]
+    },
+    "ca": {
+     "intro": "Tot té un costat bo. Aquest l’ensenyo, i l’altre el giro en silenci cap a la paret.",
+     "points": [
+      {
+       "title": "Boira que corre darrere teu.",
+       "text": "Posa-la sobre algú en un vídeo i l’acompanya, endavant i enrere. Si el perd, ho reconeix i mostra on."
+      },
+      {
+       "title": "Una altra vista darrere teu.",
+       "text": "La teva cuina, però amb el mar. Un color, una escena, la teva pròpia foto o vídeo: ningú no ha d’endreçar res."
+      },
+      {
+       "title": "Una segona vida per a publicacions antigues.",
+       "text": "Posa-la en mirall, retalla-la, escurça-la, dona-li un dels 17 efectes. El fitxer oblida on i quan es va fer. Un fitxer molt discret."
+      },
+      {
+       "title": "Un GIF d’aquí fins allà.",
+       "text": "Tria els segons: endavant, endarrere o anada i tornada. El gat cau del sofà tantes vegades com vulguis."
+      },
+      {
+       "title": "Filigrana a tot arreu.",
+       "text": "Fotos, vídeos, PDF, Word, Excel, PowerPoint. L’única cosa que encara no sé signar és una patata."
+      },
+      {
+       "title": "Res no surt del Mac.",
+       "text": "No hi ha servidor, així que no hi ha d’on filtrar res."
+      },
+      {
+       "title": "Els originals, segurs.",
+       "text": "Sempre faig una còpia. Experimenta com si ningú no mirés. Ningú no mira."
+      },
+      {
+       "title": "40 idiomes.",
+       "text": "La boira és igual d’espessa en tots."
+      }
+     ]
+    },
+    "ja": {
+     "intro": "どんなものにも、いい一面があります。そちらを見せて、もう一方はそっと壁に向けます。",
+     "points": [
+      {
+       "title": "あとを追いかける霧。",
+       "text": "ビデオの中の誰かに置けば、前にも後ろにもついていきます。見失ったら正直に認めて、どこでかを見せます。"
+      },
+      {
+       "title": "後ろの眺めを変える。",
+       "text": "いつものキッチンに、海を。色でも、風景でも、自分の写真やビデオでも。片付けはいりません。"
+      },
+      {
+       "title": "古い投稿に第二の人生を。",
+       "text": "左右を反転し、切り取り、短くして、17種類のエフェクトからひとつ。ファイルは、いつどこで撮られたかを忘れます。とても口の堅いファイルです。"
+      },
+      {
+       "title": "ここからそこまでのGIF。",
+       "text": "秒を選んで、前へ、逆へ、行って戻って。猫は好きなだけソファから落ちます。"
+      },
+      {
+       "title": "何にでも透かし。",
+       "text": "写真、ビデオ、PDF、Word、Excel、PowerPoint。まだサインできないのは、じゃがいもだけです。"
+      },
+      {
+       "title": "Macの外には何も出ません。",
+       "text": "サーバーがないので、漏れるところもありません。"
+      },
+      {
+       "title": "元のファイルは無事です。",
+       "text": "いつもコピーを作ります。誰も見ていないつもりで試してください。本当に誰も見ていません。"
+      },
+      {
+       "title": "40の言語。",
+       "text": "霧の濃さはどれも同じです。"
+      }
+     ]
+    },
+    "ko": {
+     "intro": "모든 것에는 좋은 면이 있습니다. 그쪽은 보여 드리고, 다른 쪽은 조용히 벽으로 돌려놓습니다.",
+     "points": [
+      {
+       "title": "따라다니는 안개.",
+       "text": "비디오 속 누군가에게 올려놓으면 앞으로도 뒤로도 함께 갑니다. 놓치면 솔직히 인정하고 어디인지 보여 줍니다."
+      },
+      {
+       "title": "뒤쪽 풍경 바꾸기.",
+       "text": "내 부엌인데 바다가 보입니다. 색상, 장면, 내 사진이나 비디오까지. 아무도 치울 필요가 없습니다."
+      },
+      {
+       "title": "오래된 게시물의 두 번째 인생.",
+       "text": "거울처럼 뒤집고, 자르고, 줄이고, 17가지 효과 중 하나를 입히십시오. 파일은 언제 어디서 찍혔는지 잊어버립니다. 입이 아주 무거운 파일입니다."
+      },
+      {
+       "title": "여기서 저기까지 GIF.",
+       "text": "몇 초를 고르십시오. 앞으로, 거꾸로, 갔다가 돌아오기. 고양이는 원하는 만큼 소파에서 떨어집니다."
+      },
+      {
+       "title": "무엇에든 워터마크.",
+       "text": "사진, 비디오, PDF, Word, Excel, PowerPoint. 아직 서명하지 못하는 것은 감자뿐입니다."
+      },
+      {
+       "title": "Mac 밖으로 나가는 것은 없습니다.",
+       "text": "서버가 없으니 샐 곳도 없습니다."
+      },
+      {
+       "title": "원본은 안전합니다.",
+       "text": "언제나 사본을 만듭니다. 아무도 보지 않는 것처럼 시험해 보십시오. 정말 아무도 안 봅니다."
+      },
+      {
+       "title": "40개 언어.",
+       "text": "안개는 어느 언어에서나 똑같이 짙습니다."
+      }
+     ]
+    },
+    "zh-Hans": {
+     "intro": "万物都有好的一面。我展示这一面，再悄悄把另一面转向墙壁。",
+     "points": [
+      {
+       "title": "会跟着跑的雾。",
+       "text": "在视频里把它放到某个人身上，它就跟着走，向前向后都行。跟丢了会老实承认，并指出在哪里。"
+      },
+      {
+       "title": "身后换个风景。",
+       "text": "还是你家厨房，只是多了大海。一种颜色、一个场景、你自己的照片或视频：谁都不用收拾。"
+      },
+      {
+       "title": "旧帖子的第二次生命。",
+       "text": "镜像、裁剪、变短，再加上17种效果中的一种。文件会忘记自己在何时何地拍摄。口风很紧的文件。"
+      },
+      {
+       "title": "从这里到那里的GIF。",
+       "text": "选好那几秒：向前、向后或来回。猫想从沙发上掉下来几次，就掉几次。"
+      },
+      {
+       "title": "什么都能加水印。",
+       "text": "照片、视频、PDF、Word、Excel、PowerPoint。目前唯一不会签名的是土豆。"
+      },
+      {
+       "title": "什么都不离开 Mac。",
+       "text": "没有服务器，也就没有地方可泄露。"
+      },
+      {
+       "title": "原件安然无恙。",
+       "text": "我总是制作副本。尽管试，就当没人在看。确实没人在看。"
+      },
+      {
+       "title": "40种语言。",
+       "text": "每一种里的雾都一样浓。"
+      }
+     ]
+    },
+    "zh-Hant": {
+     "intro": "萬物都有好的一面。我展示這一面，再悄悄把另一面轉向牆壁。",
+     "points": [
+      {
+       "title": "會跟著跑的霧。",
+       "text": "在影片裡把它放到某個人身上，它就跟著走，向前向後都行。跟丟了會老實承認，並指出在哪裡。"
+      },
+      {
+       "title": "身後換個風景。",
+       "text": "還是你家廚房，只是多了大海。一種顏色、一個場景、你自己的照片或影片：誰都不用收拾。"
+      },
+      {
+       "title": "舊貼文的第二次生命。",
+       "text": "鏡像、裁切、變短，再加上17種效果中的一種。檔案會忘記自己在何時何地拍攝。口風很緊的檔案。"
+      },
+      {
+       "title": "從這裡到那裡的GIF。",
+       "text": "選好那幾秒：向前、向後或來回。貓想從沙發上掉下來幾次，就掉幾次。"
+      },
+      {
+       "title": "什麼都能加浮水印。",
+       "text": "照片、影片、PDF、Word、Excel、PowerPoint。目前唯一不會簽名的是馬鈴薯。"
+      },
+      {
+       "title": "什麼都不離開 Mac。",
+       "text": "沒有伺服器，也就沒有地方可外洩。"
+      },
+      {
+       "title": "原件安然無恙。",
+       "text": "我總是製作副本。儘管試，就當沒人在看。確實沒人在看。"
+      },
+      {
+       "title": "40種語言。",
+       "text": "每一種裡的霧都一樣濃。"
+      }
+     ]
+    },
+    "vi": {
+     "intro": "Mọi thứ đều có mặt tốt. Tôi cho thấy mặt đó, còn mặt kia thì lặng lẽ quay vào tường.",
+     "points": [
+      {
+       "title": "Sương chạy theo bạn.",
+       "text": "Đặt nó lên ai đó trong video, nó sẽ đi cùng, cả tới lẫn lui. Nếu để lạc, nó thừa nhận và chỉ ra ở đâu."
+      },
+      {
+       "title": "Khung cảnh khác sau lưng bạn.",
+       "text": "Vẫn là bếp nhà bạn, nhưng có biển. Một màu, một khung cảnh, ảnh hoặc video của chính bạn: không ai phải dọn dẹp."
+      },
+      {
+       "title": "Cuộc đời thứ hai cho bài đăng cũ.",
+       "text": "Lật gương, cắt bớt, rút ngắn, thêm một trong 17 hiệu ứng. Tệp quên mất mình được chụp ở đâu và khi nào. Một tệp rất kín tiếng."
+      },
+      {
+       "title": "GIF từ đây đến đó.",
+       "text": "Hãy chọn những giây cần lấy: xuôi, ngược hoặc tới và lui. Con mèo ngã khỏi ghế sofa bao nhiêu lần tùy bạn."
+      },
+      {
+       "title": "Dấu chìm trên mọi thứ.",
+       "text": "Ảnh, video, PDF, Word, Excel, PowerPoint. Thứ duy nhất tôi chưa biết ký tên là củ khoai tây."
+      },
+      {
+       "title": "Không gì rời khỏi máy Mac.",
+       "text": "Không có máy chủ, nên chẳng có chỗ nào để rò rỉ."
+      },
+      {
+       "title": "Bản gốc an toàn.",
+       "text": "Tôi luôn tạo một bản sao. Cứ thử như thể không ai nhìn. Không ai nhìn thật."
+      },
+      {
+       "title": "40 ngôn ngữ.",
+       "text": "Sương dày như nhau trong mọi thứ tiếng."
+      }
+     ]
+    },
+    "th": {
+     "intro": "ทุกอย่างมีด้านดี ผมโชว์ด้านนั้น แล้วค่อย ๆ หันอีกด้านเข้าหากำแพง",
+     "points": [
+      {
+       "title": "หมอกที่วิ่งตามคุณ",
+       "text": "วางบนใครสักคนในวิดีโอ แล้วมันจะตามไปทั้งเดินหน้าและถอยหลัง ถ้าคลาดกันก็ยอมรับและชี้ให้ดูว่าตรงไหน"
+      },
+      {
+       "title": "วิวใหม่ข้างหลังคุณ",
+       "text": "ครัวของคุณเอง แต่มีทะเล จะเป็นสี ฉาก หรือรูปและวิดีโอของคุณเองก็ได้: ไม่มีใครต้องเก็บกวาด"
+      },
+      {
+       "title": "ชีวิตที่สองของโพสต์เก่า",
+       "text": "กลับด้าน ตัดขอบ ทำให้สั้นลง ใส่หนึ่งใน 17 เอฟเฟกต์ ไฟล์จะลืมว่าถ่ายที่ไหนและเมื่อไร เป็นไฟล์ที่เก็บความลับเก่งมาก"
+      },
+      {
+       "title": "GIF จากตรงนี้ถึงตรงนั้น",
+       "text": "เลือกวินาที: เดินหน้า ถอยหลัง หรือไปแล้วกลับ แมวจะตกจากโซฟากี่ครั้งก็ได้ตามใจคุณ"
+      },
+      {
+       "title": "ลายน้ำบนทุกอย่าง",
+       "text": "รูป วิดีโอ PDF, Word, Excel, PowerPoint สิ่งเดียวที่ยังเซ็นชื่อไม่ได้คือมันฝรั่ง"
+      },
+      {
+       "title": "ไม่มีอะไรออกจาก Mac",
+       "text": "ไม่มีเซิร์ฟเวอร์ จึงไม่มีที่ให้รั่ว"
+      },
+      {
+       "title": "ต้นฉบับปลอดภัย",
+       "text": "ทำสำเนาทุกครั้ง ลองได้เหมือนไม่มีใครดูอยู่ ก็ไม่มีใครดูจริง ๆ"
+      },
+      {
+       "title": "40 ภาษา",
+       "text": "หมอกหนาเท่ากันทุกภาษา"
+      }
+     ]
+    },
+    "id": {
+     "intro": "Segala sesuatu punya sisi baik. Sisi itu saya tunjukkan, dan yang satunya diam-diam saya hadapkan ke dinding.",
+     "points": [
+      {
+       "title": "Kabut yang berlari mengikuti Anda.",
+       "text": "Letakkan pada seseorang di video, dan kabut ikut bergerak, maju dan mundur. Kalau kehilangan, ia mengaku dan menunjukkan di mana."
+      },
+      {
+       "title": "Pemandangan lain di belakang Anda.",
+       "text": "Dapur Anda, tetapi dengan laut. Warna, pemandangan, foto atau video Anda sendiri: tidak ada yang perlu beres-beres."
+      },
+      {
+       "title": "Kehidupan kedua untuk postingan lama.",
+       "text": "Cerminkan, potong, pendekkan, beri salah satu dari 17 efek. File lupa di mana dan kapan ia dibuat. File yang sangat pandai menjaga rahasia."
+      },
+      {
+       "title": "GIF dari sini sampai sana.",
+       "text": "Pilih detiknya: maju, mundur, atau bolak-balik. Kucing jatuh dari sofa sesering yang Anda mau."
+      },
+      {
+       "title": "Tanda air di segala hal.",
+       "text": "Foto, video, PDF, Word, Excel, PowerPoint. Satu-satunya yang belum bisa saya tandai adalah kentang."
+      },
+      {
+       "title": "Tidak ada yang meninggalkan Mac.",
+       "text": "Tidak ada server, jadi tidak ada yang bisa bocor."
+      },
+      {
+       "title": "File asli aman.",
+       "text": "Saya selalu membuat salinan. Bereksperimenlah seolah tidak ada yang melihat. Memang tidak ada."
+      },
+      {
+       "title": "40 bahasa.",
+       "text": "Kabutnya sama tebal di semuanya."
+      }
+     ]
+    },
+    "ms": {
+     "intro": "Segala-galanya ada sisi yang baik. Sisi itu saya tunjukkan, dan yang satu lagi saya pusingkan senyap-senyap ke dinding.",
+     "points": [
+      {
+       "title": "Kabus yang berlari mengikuti anda.",
+       "text": "Letakkan pada seseorang dalam video, dan ia ikut bergerak, ke depan dan ke belakang. Jika hilang jejak, ia mengaku dan menunjukkan di mana."
+      },
+      {
+       "title": "Pemandangan lain di belakang anda.",
+       "text": "Dapur anda, tetapi dengan laut. Warna, pemandangan, foto atau video anda sendiri: tiada sesiapa perlu mengemas."
+      },
+      {
+       "title": "Kehidupan kedua untuk siaran lama.",
+       "text": "Cerminkan, potong, pendekkan, letakkan satu daripada 17 kesan. Fail lupa di mana dan bila ia dibuat. Fail yang sangat pandai menyimpan rahsia."
+      },
+      {
+       "title": "GIF dari sini hingga sana.",
+       "text": "Pilih saatnya: ke hadapan, ke belakang, atau pergi dan balik. Kucing jatuh dari sofa sekerap yang anda mahu."
+      },
+      {
+       "title": "Tera air pada segala-galanya.",
+       "text": "Foto, video, PDF, Word, Excel, PowerPoint. Satu-satunya yang belum dapat saya tandatangani ialah kentang."
+      },
+      {
+       "title": "Tiada apa meninggalkan Mac.",
+       "text": "Tiada pelayan, jadi tiada tempat untuk bocor."
+      },
+      {
+       "title": "Fail asal selamat.",
+       "text": "Saya sentiasa membuat salinan. Cubalah seolah-olah tiada siapa melihat. Memang tiada."
+      },
+      {
+       "title": "40 bahasa.",
+       "text": "Kabusnya sama tebal dalam semuanya."
+      }
+     ]
+    },
+    "hi": {
+     "intro": "हर चीज़ का एक अच्छा पहलू होता है। मैं वही दिखाता हूँ, और दूसरे को चुपचाप दीवार की ओर घुमा देता हूँ।",
+     "points": [
+      {
+       "title": "कोहरा जो पीछे-पीछे दौड़ता है।",
+       "text": "वीडियो में इसे किसी पर रखें, यह आगे भी साथ चलेगा और पीछे भी। खो दे तो मान लेता है और दिखाता है कि कहाँ।"
+      },
+      {
+       "title": "पीठ पीछे नया नज़ारा।",
+       "text": "आपकी अपनी रसोई, पर समुद्र के साथ। कोई रंग, कोई दृश्य, अपनी तस्वीर या वीडियो: किसी को सफ़ाई नहीं करनी पड़ती।"
+      },
+      {
+       "title": "पुरानी पोस्ट की दूसरी ज़िंदगी।",
+       "text": "आईने में पलटें, काटें, छोटा करें, 17 में से कोई इफ़ेक्ट लगाएँ। फ़ाइल भूल जाती है कि वह कहाँ और कब बनी। बहुत राज़दार फ़ाइल है।"
+      },
+      {
+       "title": "यहाँ से वहाँ तक का GIF।",
+       "text": "सेकंड चुनें: आगे, उल्टा या आना-जाना। बिल्ली सोफ़े से उतनी बार गिरेगी जितनी बार आप चाहें।"
+      },
+      {
+       "title": "हर चीज़ पर वॉटरमार्क।",
+       "text": "फ़ोटो, वीडियो, PDF, Word, Excel, PowerPoint। बस आलू पर हस्ताक्षर करना अभी नहीं आता।"
+      },
+      {
+       "title": "Mac से कुछ बाहर नहीं जाता।",
+       "text": "सर्वर है ही नहीं, तो रिसने की जगह भी नहीं।"
+      },
+      {
+       "title": "मूल फ़ाइलें सुरक्षित हैं।",
+       "text": "मैं हमेशा एक प्रति बनाता हूँ। ऐसे आज़माएँ जैसे कोई देख न रहा हो। कोई देख भी नहीं रहा।"
+      },
+      {
+       "title": "40 भाषाएँ।",
+       "text": "कोहरा सबमें बराबर घना है।"
+      }
+     ]
+    },
+    "ar": {
+     "intro": "لكل شيء جانب حسن. أُظهر ذلك الجانب، وأدير الآخر بهدوء نحو الجدار.",
+     "points": [
+      {
+       "title": "ضباب يركض خلفك.",
+       "text": "ضعه على شخص في فيديو فيرافقه إلى الأمام وإلى الخلف. وإن فقده اعترف بذلك وأراك أين."
+      },
+      {
+       "title": "منظر آخر خلفك.",
+       "text": "مطبخك نفسه، لكن مع البحر. لون أو مشهد أو صورتك أو الفيديو الخاص بك: لا أحد مضطر إلى الترتيب."
+      },
+      {
+       "title": "حياة ثانية للمنشورات القديمة.",
+       "text": "اعكسه، قصّه، قصّره، وأضف إليه واحدًا من 17 تأثيرًا. ينسى الملف أين ومتى التُقط. ملف كتوم جدًا."
+      },
+      {
+       "title": "صورة GIF من هنا إلى هناك.",
+       "text": "اختر الثواني: إلى الأمام أو إلى الخلف أو ذهابًا وإيابًا. تسقط القطة عن الأريكة بقدر ما تشاء."
+      },
+      {
+       "title": "علامة مائية على كل شيء.",
+       "text": "صور وفيديوهات وPDF وWord وExcel وPowerPoint. الشيء الوحيد الذي لا أجيد توقيعه بعد هو البطاطا."
+      },
+      {
+       "title": "لا شيء يغادر الـ Mac.",
+       "text": "لا يوجد خادم، فلا يوجد ما يتسرب منه شيء."
+      },
+      {
+       "title": "الملفات الأصلية في أمان.",
+       "text": "أصنع نسخة دائمًا. جرّب كأن لا أحد يراقب. لا أحد يراقب."
+      },
+      {
+       "title": "40 لغة.",
+       "text": "الضباب كثيف بالقدر نفسه فيها كلها."
+      }
+     ]
+    },
+    "he": {
+     "intro": "לכל דבר יש צד טוב. אותו אני מראה, ואת השני אני מפנה בשקט אל הקיר.",
+     "points": [
+      {
+       "title": "ערפל שרץ אחריך.",
+       "text": "מניחים אותו על מישהו בסרטון, והוא הולך איתו קדימה ואחורה. אם הוא מאבד אותו, הוא מודה בכך ומראה איפה."
+      },
+      {
+       "title": "נוף אחר מאחורי הגב.",
+       "text": "המטבח שלך, רק עם ים. צבע, סצנה, תמונה או סרטון משלך: אף אחד לא צריך לסדר."
+      },
+      {
+       "title": "חיים שניים לפוסטים ישנים.",
+       "text": "הופכים במראה, חותכים, מקצרים, מוסיפים אחד מ־17 אפקטים. הקובץ שוכח איפה ומתי הוא צולם. קובץ דיסקרטי מאוד."
+      },
+      {
+       "title": "תמונת GIF מכאן ועד שם.",
+       "text": "בוחרים את השניות: קדימה, אחורה או הלוך ושוב. החתול נופל מהספה כמה פעמים שרוצים."
+      },
+      {
+       "title": "סימן מים על הכול.",
+       "text": "תמונות, סרטונים, PDF, Word, Excel, PowerPoint. הדבר היחיד שאני עוד לא יודע לחתום עליו הוא תפוח אדמה."
+      },
+      {
+       "title": "שום דבר לא יוצא מה‑Mac.",
+       "text": "אין שרת, ולכן אין מאיפה לדלוף."
+      },
+      {
+       "title": "קובצי המקור בטוחים.",
+       "text": "אני תמיד יוצר עותק. אפשר להתנסות כאילו אף אחד לא רואה. אף אחד באמת לא רואה."
+      },
+      {
+       "title": "40 שפות.",
+       "text": "הערפל סמיך באותה מידה בכולן."
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

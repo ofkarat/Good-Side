@@ -1,0 +1,1476 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSDesktopFolderUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يفتح Good Side الملفات التي تختارها ويحفظ النسخ بجانبها."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side отваря файловете, които изберете, и записва копията до тях."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El Good Side obre els fitxers que tries i en desa les còpies al costat."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otevírá soubory, které vyberete, a ukládá kopie vedle nich."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side åbner de arkiver, du vælger, og arkiverer kopierne ved siden af dem."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side öffnet die Dateien, die du auswählst, und sichert die Kopien daneben."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Good Side ανοίγει τα αρχεία που επιλέγετε και αποθηκεύει τα αντίγραφα δίπλα τους."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side opens the files you choose and saves the copies next to them."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side abre los archivos que eliges y guarda las copias junto a ellos."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side abre los archivos que eliges y guarda las copias junto a ellos."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side avab teie valitud failid ja salvestab koopiad nende kõrvale."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side avaa valitsemasi tiedostot ja tallentaa kopiot niiden viereen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side ouvre les fichiers que vous choisissez et enregistre les copies à côté."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "״Good Side״ פותח את הקבצים שנבחרו ושומר את העותקים לידם."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side आपकी चुनी हुई फ़ाइलें खोलता है और कॉपियाँ उनके पास सहेजता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otvara datoteke koje odaberete i sprema kopije pokraj njih."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Good Side megnyitja a kiválasztott fájlokat, és melléjük menti a másolatokat."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side membuka file yang Anda pilih dan menyimpan salinannya di sebelahnya."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side apre i file che scegli e salva le copie accanto."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Sideは選んだファイルを開き、その隣にコピーを保存します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side는 선택한 파일을 열고 그 옆에 사본을 저장합니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "„Good Side“ atidaro jūsų pasirinktus failus ir įrašo kopijas šalia jų."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side atver failus, kurus izvēlaties, un saglabā kopijas tiem blakus."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side membuka fail yang anda pilih dan menyimpan salinannya di sebelah."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side åpner filene du velger, og arkiverer kopiene ved siden av dem."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side opent de bestanden die je kiest en bewaart de kopieën ernaast."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otwiera pliki, które wybierzesz, i zapisuje kopie obok nich."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Good Side abre os arquivos que você escolhe e salva as cópias ao lado deles."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Good Side abre os ficheiros que escolher e guarda as cópias ao lado deles."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side deschide fișierele pe care le alegeți și salvează copiile lângă ele."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side открывает файлы, которые ты выбираешь, и сохраняет копии рядом с ними."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otvára súbory, ktoré vyberiete, a ukladá kópie vedľa nich."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side odpira datoteke, ki jih izberete, in shranjuje kopije poleg njih."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side öppnar filerna du väljer och sparar kopiorna bredvid dem."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side เปิดไฟล์ที่คุณเลือกและบันทึกสำเนาไว้ข้าง ๆ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side seçtiğiniz dosyaları açar ve kopyaları yanlarına kaydeder."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side відкриває файли, які ти вибираєш, і зберігає копії поруч із ними."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side mở các tệp bạn chọn và lưu bản sao bên cạnh chúng."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side会打开你选取的文件，并把副本存储在它们旁边。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side會打開你選擇的檔案，並把副本儲存在它們旁邊。"
+          }
+        }
+      }
+    },
+    "NSDocumentsFolderUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يفتح Good Side الملفات التي تختارها ويحفظ النسخ بجانبها."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side отваря файловете, които изберете, и записва копията до тях."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El Good Side obre els fitxers que tries i en desa les còpies al costat."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otevírá soubory, které vyberete, a ukládá kopie vedle nich."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side åbner de arkiver, du vælger, og arkiverer kopierne ved siden af dem."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side öffnet die Dateien, die du auswählst, und sichert die Kopien daneben."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Good Side ανοίγει τα αρχεία που επιλέγετε και αποθηκεύει τα αντίγραφα δίπλα τους."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side opens the files you choose and saves the copies next to them."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side abre los archivos que eliges y guarda las copias junto a ellos."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side abre los archivos que eliges y guarda las copias junto a ellos."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side avab teie valitud failid ja salvestab koopiad nende kõrvale."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side avaa valitsemasi tiedostot ja tallentaa kopiot niiden viereen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side ouvre les fichiers que vous choisissez et enregistre les copies à côté."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "״Good Side״ פותח את הקבצים שנבחרו ושומר את העותקים לידם."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side आपकी चुनी हुई फ़ाइलें खोलता है और कॉपियाँ उनके पास सहेजता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otvara datoteke koje odaberete i sprema kopije pokraj njih."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Good Side megnyitja a kiválasztott fájlokat, és melléjük menti a másolatokat."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side membuka file yang Anda pilih dan menyimpan salinannya di sebelahnya."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side apre i file che scegli e salva le copie accanto."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Sideは選んだファイルを開き、その隣にコピーを保存します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side는 선택한 파일을 열고 그 옆에 사본을 저장합니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "„Good Side“ atidaro jūsų pasirinktus failus ir įrašo kopijas šalia jų."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side atver failus, kurus izvēlaties, un saglabā kopijas tiem blakus."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side membuka fail yang anda pilih dan menyimpan salinannya di sebelah."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side åpner filene du velger, og arkiverer kopiene ved siden av dem."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side opent de bestanden die je kiest en bewaart de kopieën ernaast."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otwiera pliki, które wybierzesz, i zapisuje kopie obok nich."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Good Side abre os arquivos que você escolhe e salva as cópias ao lado deles."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Good Side abre os ficheiros que escolher e guarda as cópias ao lado deles."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side deschide fișierele pe care le alegeți și salvează copiile lângă ele."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side открывает файлы, которые ты выбираешь, и сохраняет копии рядом с ними."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otvára súbory, ktoré vyberiete, a ukladá kópie vedľa nich."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side odpira datoteke, ki jih izberete, in shranjuje kopije poleg njih."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side öppnar filerna du väljer och sparar kopiorna bredvid dem."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side เปิดไฟล์ที่คุณเลือกและบันทึกสำเนาไว้ข้าง ๆ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side seçtiğiniz dosyaları açar ve kopyaları yanlarına kaydeder."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side відкриває файли, які ти вибираєш, і зберігає копії поруч із ними."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side mở các tệp bạn chọn và lưu bản sao bên cạnh chúng."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side会打开你选取的文件，并把副本存储在它们旁边。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side會打開你選擇的檔案，並把副本儲存在它們旁邊。"
+          }
+        }
+      }
+    },
+    "NSDownloadsFolderUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يفتح Good Side الملفات التي تختارها ويحفظ النسخ بجانبها."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side отваря файловете, които изберете, и записва копията до тях."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El Good Side obre els fitxers que tries i en desa les còpies al costat."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otevírá soubory, které vyberete, a ukládá kopie vedle nich."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side åbner de arkiver, du vælger, og arkiverer kopierne ved siden af dem."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side öffnet die Dateien, die du auswählst, und sichert die Kopien daneben."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Good Side ανοίγει τα αρχεία που επιλέγετε και αποθηκεύει τα αντίγραφα δίπλα τους."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side opens the files you choose and saves the copies next to them."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side abre los archivos que eliges y guarda las copias junto a ellos."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side abre los archivos que eliges y guarda las copias junto a ellos."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side avab teie valitud failid ja salvestab koopiad nende kõrvale."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side avaa valitsemasi tiedostot ja tallentaa kopiot niiden viereen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side ouvre les fichiers que vous choisissez et enregistre les copies à côté."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "״Good Side״ פותח את הקבצים שנבחרו ושומר את העותקים לידם."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side आपकी चुनी हुई फ़ाइलें खोलता है और कॉपियाँ उनके पास सहेजता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otvara datoteke koje odaberete i sprema kopije pokraj njih."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Good Side megnyitja a kiválasztott fájlokat, és melléjük menti a másolatokat."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side membuka file yang Anda pilih dan menyimpan salinannya di sebelahnya."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side apre i file che scegli e salva le copie accanto."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Sideは選んだファイルを開き、その隣にコピーを保存します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side는 선택한 파일을 열고 그 옆에 사본을 저장합니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "„Good Side“ atidaro jūsų pasirinktus failus ir įrašo kopijas šalia jų."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side atver failus, kurus izvēlaties, un saglabā kopijas tiem blakus."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side membuka fail yang anda pilih dan menyimpan salinannya di sebelah."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side åpner filene du velger, og arkiverer kopiene ved siden av dem."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side opent de bestanden die je kiest en bewaart de kopieën ernaast."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otwiera pliki, które wybierzesz, i zapisuje kopie obok nich."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Good Side abre os arquivos que você escolhe e salva as cópias ao lado deles."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Good Side abre os ficheiros que escolher e guarda as cópias ao lado deles."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side deschide fișierele pe care le alegeți și salvează copiile lângă ele."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side открывает файлы, которые ты выбираешь, и сохраняет копии рядом с ними."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otvára súbory, ktoré vyberiete, a ukladá kópie vedľa nich."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side odpira datoteke, ki jih izberete, in shranjuje kopije poleg njih."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side öppnar filerna du väljer och sparar kopiorna bredvid dem."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side เปิดไฟล์ที่คุณเลือกและบันทึกสำเนาไว้ข้าง ๆ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side seçtiğiniz dosyaları açar ve kopyaları yanlarına kaydeder."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side відкриває файли, які ти вибираєш, і зберігає копії поруч із ними."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side mở các tệp bạn chọn và lưu bản sao bên cạnh chúng."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side会打开你选取的文件，并把副本存储在它们旁边。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side會打開你選擇的檔案，並把副本儲存在它們旁邊。"
+          }
+        }
+      }
+    },
+    "NSFileProviderDomainUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يفتح Good Side الملفات التي تختارها ويحفظ النسخ بجانبها."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side отваря файловете, които изберете, и записва копията до тях."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El Good Side obre els fitxers que tries i en desa les còpies al costat."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otevírá soubory, které vyberete, a ukládá kopie vedle nich."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side åbner de arkiver, du vælger, og arkiverer kopierne ved siden af dem."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side öffnet die Dateien, die du auswählst, und sichert die Kopien daneben."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Good Side ανοίγει τα αρχεία που επιλέγετε και αποθηκεύει τα αντίγραφα δίπλα τους."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side opens the files you choose and saves the copies next to them."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side abre los archivos que eliges y guarda las copias junto a ellos."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side abre los archivos que eliges y guarda las copias junto a ellos."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side avab teie valitud failid ja salvestab koopiad nende kõrvale."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side avaa valitsemasi tiedostot ja tallentaa kopiot niiden viereen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side ouvre les fichiers que vous choisissez et enregistre les copies à côté."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "״Good Side״ פותח את הקבצים שנבחרו ושומר את העותקים לידם."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side आपकी चुनी हुई फ़ाइलें खोलता है और कॉपियाँ उनके पास सहेजता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otvara datoteke koje odaberete i sprema kopije pokraj njih."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Good Side megnyitja a kiválasztott fájlokat, és melléjük menti a másolatokat."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side membuka file yang Anda pilih dan menyimpan salinannya di sebelahnya."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side apre i file che scegli e salva le copie accanto."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Sideは選んだファイルを開き、その隣にコピーを保存します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side는 선택한 파일을 열고 그 옆에 사본을 저장합니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "„Good Side“ atidaro jūsų pasirinktus failus ir įrašo kopijas šalia jų."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side atver failus, kurus izvēlaties, un saglabā kopijas tiem blakus."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side membuka fail yang anda pilih dan menyimpan salinannya di sebelah."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side åpner filene du velger, og arkiverer kopiene ved siden av dem."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side opent de bestanden die je kiest en bewaart de kopieën ernaast."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otwiera pliki, które wybierzesz, i zapisuje kopie obok nich."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Good Side abre os arquivos que você escolhe e salva as cópias ao lado deles."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Good Side abre os ficheiros que escolher e guarda as cópias ao lado deles."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side deschide fișierele pe care le alegeți și salvează copiile lângă ele."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side открывает файлы, которые ты выбираешь, и сохраняет копии рядом с ними."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otvára súbory, ktoré vyberiete, a ukladá kópie vedľa nich."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side odpira datoteke, ki jih izberete, in shranjuje kopije poleg njih."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side öppnar filerna du väljer och sparar kopiorna bredvid dem."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side เปิดไฟล์ที่คุณเลือกและบันทึกสำเนาไว้ข้าง ๆ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side seçtiğiniz dosyaları açar ve kopyaları yanlarına kaydeder."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side відкриває файли, які ти вибираєш, і зберігає копії поруч із ними."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side mở các tệp bạn chọn và lưu bản sao bên cạnh chúng."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side会打开你选取的文件，并把副本存储在它们旁边。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side會打開你選擇的檔案，並把副本儲存在它們旁邊。"
+          }
+        }
+      }
+    },
+    "NSNetworkVolumesUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يفتح Good Side الملفات التي تختارها ويحفظ النسخ بجانبها."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side отваря файловете, които изберете, и записва копията до тях."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El Good Side obre els fitxers que tries i en desa les còpies al costat."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otevírá soubory, které vyberete, a ukládá kopie vedle nich."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side åbner de arkiver, du vælger, og arkiverer kopierne ved siden af dem."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side öffnet die Dateien, die du auswählst, und sichert die Kopien daneben."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Good Side ανοίγει τα αρχεία που επιλέγετε και αποθηκεύει τα αντίγραφα δίπλα τους."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side opens the files you choose and saves the copies next to them."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side abre los archivos que eliges y guarda las copias junto a ellos."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side abre los archivos que eliges y guarda las copias junto a ellos."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side avab teie valitud failid ja salvestab koopiad nende kõrvale."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side avaa valitsemasi tiedostot ja tallentaa kopiot niiden viereen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side ouvre les fichiers que vous choisissez et enregistre les copies à côté."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "״Good Side״ פותח את הקבצים שנבחרו ושומר את העותקים לידם."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side आपकी चुनी हुई फ़ाइलें खोलता है और कॉपियाँ उनके पास सहेजता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otvara datoteke koje odaberete i sprema kopije pokraj njih."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Good Side megnyitja a kiválasztott fájlokat, és melléjük menti a másolatokat."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side membuka file yang Anda pilih dan menyimpan salinannya di sebelahnya."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side apre i file che scegli e salva le copie accanto."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Sideは選んだファイルを開き、その隣にコピーを保存します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side는 선택한 파일을 열고 그 옆에 사본을 저장합니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "„Good Side“ atidaro jūsų pasirinktus failus ir įrašo kopijas šalia jų."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side atver failus, kurus izvēlaties, un saglabā kopijas tiem blakus."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side membuka fail yang anda pilih dan menyimpan salinannya di sebelah."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side åpner filene du velger, og arkiverer kopiene ved siden av dem."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side opent de bestanden die je kiest en bewaart de kopieën ernaast."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otwiera pliki, które wybierzesz, i zapisuje kopie obok nich."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Good Side abre os arquivos que você escolhe e salva as cópias ao lado deles."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Good Side abre os ficheiros que escolher e guarda as cópias ao lado deles."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side deschide fișierele pe care le alegeți și salvează copiile lângă ele."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side открывает файлы, которые ты выбираешь, и сохраняет копии рядом с ними."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otvára súbory, ktoré vyberiete, a ukladá kópie vedľa nich."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side odpira datoteke, ki jih izberete, in shranjuje kopije poleg njih."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side öppnar filerna du väljer och sparar kopiorna bredvid dem."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side เปิดไฟล์ที่คุณเลือกและบันทึกสำเนาไว้ข้าง ๆ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side seçtiğiniz dosyaları açar ve kopyaları yanlarına kaydeder."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side відкриває файли, які ти вибираєш, і зберігає копії поруч із ними."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side mở các tệp bạn chọn và lưu bản sao bên cạnh chúng."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side会打开你选取的文件，并把副本存储在它们旁边。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side會打開你選擇的檔案，並把副本儲存在它們旁邊。"
+          }
+        }
+      }
+    },
+    "NSRemovableVolumesUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يفتح Good Side الملفات التي تختارها ويحفظ النسخ بجانبها."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side отваря файловете, които изберете, и записва копията до тях."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El Good Side obre els fitxers que tries i en desa les còpies al costat."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otevírá soubory, které vyberete, a ukládá kopie vedle nich."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side åbner de arkiver, du vælger, og arkiverer kopierne ved siden af dem."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side öffnet die Dateien, die du auswählst, und sichert die Kopien daneben."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Good Side ανοίγει τα αρχεία που επιλέγετε και αποθηκεύει τα αντίγραφα δίπλα τους."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side opens the files you choose and saves the copies next to them."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side abre los archivos que eliges y guarda las copias junto a ellos."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side abre los archivos que eliges y guarda las copias junto a ellos."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side avab teie valitud failid ja salvestab koopiad nende kõrvale."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side avaa valitsemasi tiedostot ja tallentaa kopiot niiden viereen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side ouvre les fichiers que vous choisissez et enregistre les copies à côté."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "״Good Side״ פותח את הקבצים שנבחרו ושומר את העותקים לידם."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side आपकी चुनी हुई फ़ाइलें खोलता है और कॉपियाँ उनके पास सहेजता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otvara datoteke koje odaberete i sprema kopije pokraj njih."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Good Side megnyitja a kiválasztott fájlokat, és melléjük menti a másolatokat."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side membuka file yang Anda pilih dan menyimpan salinannya di sebelahnya."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side apre i file che scegli e salva le copie accanto."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Sideは選んだファイルを開き、その隣にコピーを保存します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side는 선택한 파일을 열고 그 옆에 사본을 저장합니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "„Good Side“ atidaro jūsų pasirinktus failus ir įrašo kopijas šalia jų."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side atver failus, kurus izvēlaties, un saglabā kopijas tiem blakus."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side membuka fail yang anda pilih dan menyimpan salinannya di sebelah."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side åpner filene du velger, og arkiverer kopiene ved siden av dem."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side opent de bestanden die je kiest en bewaart de kopieën ernaast."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otwiera pliki, które wybierzesz, i zapisuje kopie obok nich."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Good Side abre os arquivos que você escolhe e salva as cópias ao lado deles."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Good Side abre os ficheiros que escolher e guarda as cópias ao lado deles."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side deschide fișierele pe care le alegeți și salvează copiile lângă ele."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side открывает файлы, которые ты выбираешь, и сохраняет копии рядом с ними."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side otvára súbory, ktoré vyberiete, a ukladá kópie vedľa nich."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side odpira datoteke, ki jih izberete, in shranjuje kopije poleg njih."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side öppnar filerna du väljer och sparar kopiorna bredvid dem."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side เปิดไฟล์ที่คุณเลือกและบันทึกสำเนาไว้ข้าง ๆ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side seçtiğiniz dosyaları açar ve kopyaları yanlarına kaydeder."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side відкриває файли, які ти вибираєш, і зберігає копії поруч із ними."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side mở các tệp bạn chọn và lưu bản sao bên cạnh chúng."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side会打开你选取的文件，并把副本存储在它们旁边。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good Side會打開你選擇的檔案，並把副本儲存在它們旁邊。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
